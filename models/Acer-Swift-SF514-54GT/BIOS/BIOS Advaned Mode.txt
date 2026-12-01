@@ -1,0 +1,14 @@
+开启advanced菜单的方式：
+
+  1) 按电源键后 按F2 进入bios页面.
+
+  2)  按住 Fn键，然后依次按 Tab键，asdfgho 字母键，松开Fn键，然后F10保存BIOS设置并重启（注意本处一定不能在F10重启时按电源键关闭电源，然后再开机）.
+
+  3) 按电源键 后按F2再次进入bios页面，便能看到advanced菜单。（再次重启bios后，高级菜单会再次隐藏，需要再次循环以上操作来调出高级菜单.）
+
+How to access the Advanced menu:
+Press the power button, then press F2 to enter the BIOS page.
+
+Hold down the Fn key, then press the Tab key, followed by the letters asdfgho Release the Fn key, then press F10 to save the BIOS settings and restart. 
+
+Press the power button, then press F2 again to enter the BIOS page. You will now see the Advanced menu. (Note: The Advanced menu will be hidden again after restarting the BIOS. You need to repeat the above steps to access it again.)

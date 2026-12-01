@@ -1,0 +1,36 @@
+{
+  "repo": "Acer-Swift-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer Swift",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Swift (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "swift"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/Swift/SF314-52 SF514-52T",
+      "slug": "acer-swift-sf314-52-sf514-52t-efi",
+      "title_en": "Acer Swift SF314-52 SF514-52T",
+      "folder": "Acer-Swift-SF314-52-SF514-52T",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Swift/SF514-54GT",
+      "slug": "acer-swift-sf514-54gt-efi",
+      "title_en": "Acer Swift SF514-54GT",
+      "folder": "Acer-Swift-SF514-54GT",
+      "version": "1.0.8"
+    }
+  ]
+}
