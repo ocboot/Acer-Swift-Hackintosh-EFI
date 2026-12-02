@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Acer Swift",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Swift (2 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Acer Swift Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
