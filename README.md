@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Acer Swift SF314-52 SF514-52T** — [EFI Download](https://github.com/ocboot/Acer-Swift-Hackintosh-EFI/releases/download/latest/Acer-Swift-SF314-52-SF514-52T-EFI.7z) · [Details](https://ocboot.com/acer-swift-sf314-52-sf514-52t-efi/)
-- **Acer Swift SF514-54GT** — [EFI Download](https://github.com/ocboot/Acer-Swift-Hackintosh-EFI/releases/download/latest/Acer-Swift-SF514-54GT-EFI.7z) · [Details](https://ocboot.com/acer-swift-sf514-54gt-efi/)
+- **Acer Swift SF314-52 SF514-52T** — [EFI Download](https://github.com/ocboot/Acer-Swift-Hackintosh-EFI/releases/download/latest/Acer-Swift-SF314-52-SF514-52T-EFI.7z) · [Details](https://ocboot.com/acer-swift-sf314-52-sf514-52t-hackintosh-efi/)
+- **Acer Swift SF514-54GT** — [EFI Download](https://github.com/ocboot/Acer-Swift-Hackintosh-EFI/releases/download/latest/Acer-Swift-SF514-54GT-EFI.7z) · [Details](https://ocboot.com/acer-swift-sf514-54gt-hackintosh-efi/)
 
 ## Installation Guide
 
